@@ -14,6 +14,7 @@ leeetcode-problems
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rajshree051205-cloud/solve/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/rajshree051205-cloud/solve/tree/main/0257-binary-tree-paths/) | Easy |
@@ -24,12 +25,14 @@ leeetcode-problems
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rajshree051205-cloud/solve/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/rajshree051205-cloud/solve/tree/main/0257-binary-tree-paths/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
 ## String
 | Problem Name | Difficulty |
