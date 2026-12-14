@@ -14,6 +14,7 @@ leeetcode-problems
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0096-unique-binary-search-trees](https://github.com/rajshree051205-cloud/solve/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
@@ -23,10 +24,12 @@ leeetcode-problems
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0096-unique-binary-search-trees](https://github.com/rajshree051205-cloud/solve/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rajshree051205-cloud/solve/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0096-unique-binary-search-trees](https://github.com/rajshree051205-cloud/solve/tree/main/0096-unique-binary-search-trees/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
@@ -57,10 +60,12 @@ leeetcode-problems
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/rajshree051205-cloud/solve/tree/main/0070-climbing-stairs/) | Easy |
+| [0096-unique-binary-search-trees](https://github.com/rajshree051205-cloud/solve/tree/main/0096-unique-binary-search-trees/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/rajshree051205-cloud/solve/tree/main/0070-climbing-stairs/) | Easy |
+| [0096-unique-binary-search-trees](https://github.com/rajshree051205-cloud/solve/tree/main/0096-unique-binary-search-trees/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
