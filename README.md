@@ -53,4 +53,16 @@ leeetcode-problems
 | ------- | ------- |
 | [0199-binary-tree-right-side-view](https://github.com/rajshree051205-cloud/solve/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0257-binary-tree-paths](https://github.com/rajshree051205-cloud/solve/tree/main/0257-binary-tree-paths/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/rajshree051205-cloud/solve/tree/main/0070-climbing-stairs/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/rajshree051205-cloud/solve/tree/main/0070-climbing-stairs/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/rajshree051205-cloud/solve/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
