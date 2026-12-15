@@ -16,6 +16,7 @@ leeetcode-problems
 | ------- | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/rajshree051205-cloud/solve/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0099-recover-binary-search-tree](https://github.com/rajshree051205-cloud/solve/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
@@ -27,12 +28,14 @@ leeetcode-problems
 | ------- | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/rajshree051205-cloud/solve/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0099-recover-binary-search-tree](https://github.com/rajshree051205-cloud/solve/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/rajshree051205-cloud/solve/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0095-unique-binary-search-trees-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0095-unique-binary-search-trees-ii/) | Medium |
 | [0096-unique-binary-search-trees](https://github.com/rajshree051205-cloud/solve/tree/main/0096-unique-binary-search-trees/) | Medium |
+| [0099-recover-binary-search-tree](https://github.com/rajshree051205-cloud/solve/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0102-binary-tree-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rajshree051205-cloud/solve/tree/main/0103-binary-tree-zigzag-level-order-traversal/) | Medium |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rajshree051205-cloud/solve/tree/main/0107-binary-tree-level-order-traversal-ii/) | Medium |
@@ -58,6 +61,7 @@ leeetcode-problems
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0099-recover-binary-search-tree](https://github.com/rajshree051205-cloud/solve/tree/main/0099-recover-binary-search-tree/) | Medium |
 | [0199-binary-tree-right-side-view](https://github.com/rajshree051205-cloud/solve/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0257-binary-tree-paths](https://github.com/rajshree051205-cloud/solve/tree/main/0257-binary-tree-paths/) | Easy |
 ## Math
